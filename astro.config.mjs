@@ -2,11 +2,10 @@
 import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 
-// GitHub Pages : https://equinoxya.github.io/SitePortfolio
-// Sur Netlify ou un domaine perso : mettre base à "/" et changer site.
+// Hébergé sur Vercel : https://illustration.equipouet.com
 export default defineConfig({
-  site: "https://equinoxya.github.io",
-  base: "/SitePortfolio",
+  site: "https://illustration.equipouet.com",
+  base: "/",
   // Anglais à la racine, français sous /fr/
   i18n: {
     locales: ["en", "fr"],
