@@ -19,7 +19,7 @@ Prérequis : Node.js 22.12 ou plus récent.
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321/SitePortfolio/
+npm run dev      # http://localhost:4321/
 npm run build    # génère le site dans dist/
 npm run preview  # teste le build en local
 ```
@@ -71,7 +71,7 @@ Les couleurs et la police sont définies une seule fois dans `src/styles/global.
 
 ## 🌍 Traduction (anglais / français)
 
-- Anglais : `/SitePortfolio/` — Français : `/SitePortfolio/fr/`. Le bouton **FR / EN** du menu passe de l'un à l'autre.
+- Anglais : `/` — Français : `/fr/`. Le bouton **FR / EN** du menu passe de l'un à l'autre.
 - Textes de l'interface (menu, boutons, titres) : `src/i18n/ui.ts`.
 - Dans les JSON, un texte peut être identique dans les deux langues (`"title": "Tavara"`) ou traduit (`"title": { "en": "…", "fr": "…" }`).
 - Ajouter une langue : l'ajouter dans `languages` et `ui` (`src/i18n/ui.ts`), dans `locales` (`astro.config.mjs`), puis créer `src/pages/<langue>/index.astro`.
